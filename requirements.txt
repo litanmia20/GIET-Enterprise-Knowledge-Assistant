@@ -1,0 +1,29 @@
+
+# GIET Enterprise Knowledge Intelligence Assistant
+
+# Frontend
+streamlit
+
+# Environment Configuration
+python-dotenv
+
+# Document Processing
+pypdf
+python-docx
+
+# RAG Framework
+langchain
+langchain-community
+langchain-ollama
+langchain-chroma
+langchain-huggingface
+
+# Embedding Model
+sentence-transformers
+
+# Vector Database
+chromadb
+
+# Data Processing
+pandas
+numpy
